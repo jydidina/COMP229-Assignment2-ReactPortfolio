@@ -8,6 +8,7 @@ Personal portfolio website built with React for **COMP229 Web Application Develo
 | Student ID | 2024111534 |
 | Stack | React 18 + Vite 4 + React Router 6 |
 | Dev server | `http://localhost:5173` |
+| Repository | https://github.com/jydidina/COMP229-Assignment2-ReactPortfolio |
 
 ## Pages
 
@@ -18,7 +19,7 @@ Six routes, all reachable from the navigation bar:
 | Home | `/` | Welcome message, mission statement, buttons to About and Projects |
 | About Me | `/about` | Legal name, head-and-shoulder photo, short biography, link to the resume PDF |
 | Projects | `/projects` | Three highlighted projects, each with an image, role and outcome |
-| Education | `/education` | Qualifications with institution, dates and award |
+| Education | `/education` | Qualifications with institution, dates and notes |
 | Services | `/services` | List of services offered, with illustrations |
 | Contact Me | `/contact` | Contact panel plus an interactive form (first name, last name, phone, email, message) |
 

@@ -20,17 +20,19 @@ function About() {
         {/* ── Bio ── */}
         <div className="bio">
           <h2 className="bio__name">DinaJY</h2>
-          <p className="bio__role">Full‑Stack Developer &amp; UI Designer</p>
+          <p className="bio__role">Computer Science Student &amp; Front‑End Developer</p>
           <p className="bio__id">Student ID · 2024111534</p>
           <p className="bio__text">
-            I&apos;m a Web Application Development student at my university, focused
-            on React, responsive design, and motion on the web. I love turning
-            fuzzy ideas into crisp, delightful interfaces — whether that&apos;s a
-            one‑page portfolio, a dashboard, or a simple winter coat survey.
+            I&apos;m in my third year of the Computer Science diploma at Suzhou Centennial
+            College, studying web and mobile application development. Most of my work is
+            React on the front end with Node, Express and MongoDB underneath — the same
+            stack I used to build the marketplace and the login system in my projects page.
           </p>
           <p className="bio__text">
-            Outside of class, I explore generative art, typography, and how
-            technology can make routine things feel a little more magical.
+            Alongside the web stack I study databases (COMP214), software engineering with
+            UML (COMP225) and Java desktop development with JavaFX and JDBC (COMP228).
+            I write everything down as I go: every repository here ships with a README, a
+            run book and screenshots of the working build.
           </p>
 
           <div style={{ marginTop: 28, display: 'flex', gap: 14, flexWrap: 'wrap' }}>

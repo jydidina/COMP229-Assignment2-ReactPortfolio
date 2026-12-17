@@ -48,10 +48,10 @@ function Contact() {
         <aside className="contact-panel" aria-label="Contact information">
           <h2 className="panel-title">Contact Information</h2>
           <InfoRow label="Name"         value="DinaJY" />
-          <InfoRow label="Email"        value="dinajy@student.example.ca" />
-          <InfoRow label="Phone"        value="+1 (555) 010‑2026" />
-          <InfoRow label="Location"     value="Toronto, ON · Canada" />
-          <InfoRow label="GitHub"       value="github.com/DinaJY" link="https://github.com/" />
+          <InfoRow label="Email"        value="2864558612@qq.com" link="mailto:2864558612@qq.com" />
+          <InfoRow label="Location"     value="Suzhou, Jiangsu · China" />
+          <InfoRow label="GitHub"       value="github.com/jydidina" link="https://github.com/jydidina" />
+          <InfoRow label="Program"      value="COMP229 · Web Application Development" />
           <InfoRow label="Student ID"   value="2024111534" />
         </aside>
 
@@ -88,7 +88,7 @@ function Contact() {
                 className="neon-input"
                 value={form.phone}
                 onChange={handleChange}
-                placeholder="+1 (555) …"
+                placeholder="+86 …"
               />
             </div>
             <div>

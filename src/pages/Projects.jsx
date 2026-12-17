@@ -1,38 +1,37 @@
+import marketImg from '../assets/project-marketplace.png'
+import authImg from '../assets/project-auth.png'
+import portfolioImg from '../assets/project-portfolio.png'
+
 /**
- * Projects page — at least 3 projects with image + role + outcome.
+ * Projects page — real COMP229 work with screenshot, role, stack and outcome.
  */
 const PROJECTS = [
   {
-    tag: 'React · UI/UX',
-    title: 'Winter Coat Survey',
+    tag: 'Node · Express · MongoDB',
+    title: 'COMP229 Marketplace',
+    role: 'Solo Developer',
+    outcome:
+      'Full‑stack product catalogue built for Assignment 3: Express routes, Mongoose models and server‑rendered EJS views, with product create, read, update and delete flows running against a MongoDB database.',
+    img: marketImg,
+    link: 'https://github.com/jydidina/COMP229-Assignment4-Marketplace',
+  },
+  {
+    tag: 'Auth · JWT · bcrypt',
+    title: 'Login / Logout with JWT',
+    role: 'Solo Developer',
+    outcome:
+      'Assignment 4 rebuilds the marketplace on top of a real auth layer: bcrypt password hashing, HS256 tokens carrying a jti claim, middleware that verifies the signature and a revocation list, plus a TTL index that retires expired tokens automatically. Twelve automated checks cover the whole flow.',
+    img: authImg,
+    link: 'https://github.com/jydidina/COMP229-Assignment4-Marketplace',
+  },
+  {
+    tag: 'React · Vite · Router',
+    title: 'This Portfolio',
     role: 'Designer & Developer',
     outcome:
-      'A luxury neon‑pink survey form exploring checkbox / select / toggle variants in React. Built as a class exercise that grew into a mini portfolio piece.',
-    img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=70',
-  },
-  {
-    tag: 'Full‑Stack · MERN',
-    title: 'Atelier Pink E‑Commerce',
-    role: 'Frontend Lead',
-    outcome:
-      'Headless storefront with Stripe checkout, dynamic product pages, and a custom CMS. Reduced page weight by 48% vs the original WordPress build.',
-    img: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=70',
-  },
-  {
-    tag: 'Creative Coding',
-    title: 'Neon Generative Art Lab',
-    role: 'Solo Creator',
-    outcome:
-      'A p5.js playground where viewers tweak parameters in real‑time and download their own posters. 2,400+ unique pieces generated in the first week.',
-    img: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1000&q=70',
-  },
-  {
-    tag: 'Mobile · Flutter',
-    title: 'Habit Tracker',
-    role: 'Mobile Developer',
-    outcome:
-      'Daily habit tracker with streaks, heatmaps, and a minimalist neon dark theme. Offline‑first with local SQLite sync.',
-    img: 'https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=1000&q=70',
+      'Assignment 2 itself — six routed pages sharing one neon theme, a controlled contact form with validation, and a downloadable PDF resume, built with React 18, Vite 4 and React Router 6.',
+    img: portfolioImg,
+    link: 'https://github.com/jydidina/COMP229-Assignment2-ReactPortfolio',
   },
 ]
 
@@ -41,12 +40,12 @@ function Projects() {
     <section>
       <div className="eyebrow">Selected Work</div>
       <h1 className="page-title">Things I&apos;ve built.</h1>
-      <p className="page-sub">A curated set of recent projects — each one taught me something new.</p>
+      <p className="page-sub">Course projects, shipped and documented — each one taught me something new.</p>
 
       <div className="grid-3">
         {PROJECTS.map((p) => (
           <article className="card" key={p.title}>
-            <img className="card__img" src={p.img} alt={p.title} loading="lazy" />
+            <img className="card__img" src={p.img} alt={`${p.title} screenshot`} loading="lazy" />
             <div className="card__body">
               <div className="card__tag">{p.tag}</div>
               <h3 className="card__title">{p.title}</h3>
@@ -55,6 +54,15 @@ function Projects() {
                 <br />
                 {p.outcome}
               </p>
+              <a
+                className="card__link"
+                href={p.link}
+                target="_blank"
+                rel="noreferrer"
+                style={{ color: 'var(--neon)', fontSize: '0.9rem', letterSpacing: '0.08em' }}
+              >
+                View source →
+              </a>
             </div>
           </article>
         ))}

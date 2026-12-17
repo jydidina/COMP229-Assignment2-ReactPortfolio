@@ -1,30 +1,24 @@
 /**
- * Education page — dates + degree + institution.
+ * Education page — dates + qualification + institution.
  */
 const QUALIFICATIONS = [
   {
-    year: '2024 — 2028',
-    degree: 'B.Sc. Computer Science',
-    school: 'Seneca Polytechnic (COMP229)',
-    note: 'Specialization in Web Application Development',
+    year: '2024 — 2027',
+    degree: 'Diploma in Computer Science',
+    school: 'Suzhou Centennial College',
+    note: 'Web & mobile application development stream',
   },
   {
-    year: '2023 — 2024',
-    degree: 'Certificate · Frontend Foundations',
-    school: 'Meta (Coursera)',
-    note: 'HTML · CSS · JavaScript · React essentials',
+    year: '2024 — 2026',
+    degree: 'Core COMP Coursework',
+    school: 'COMP214 · 225 · 228 · 229',
+    note: 'Databases · Software Engineering · Java · Web Application Development',
   },
   {
-    year: '2022 — 2023',
-    degree: 'Certificate · UX / UI Design',
-    school: 'Google (Coursera)',
-    note: 'Figma · user research · wireframing',
-  },
-  {
-    year: '2020 — 2024',
-    degree: 'High School Diploma',
-    school: 'Local Secondary School',
-    note: 'Graduated with Honours',
+    year: '2026',
+    degree: 'Self‑Directed Study',
+    school: 'AI‑Assisted Development',
+    note: 'Cursor & TRAE workflows, spec‑driven development, clean‑code practice',
   },
 ]
 
@@ -33,13 +27,13 @@ function Education() {
     <section>
       <div className="eyebrow">Education &amp; Qualifications</div>
       <h1 className="page-title">Where I&apos;ve studied.</h1>
-      <p className="page-sub">Every degree, every course — in one clean timeline.</p>
+      <p className="page-sub">Every qualification and course — in one clean timeline.</p>
 
       <table className="neon-table">
         <thead>
           <tr>
             <th>Years</th>
-            <th>Degree</th>
+            <th>Qualification</th>
             <th>Institution</th>
             <th>Notes</th>
           </tr>

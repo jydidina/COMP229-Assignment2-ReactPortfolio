@@ -9,10 +9,11 @@ function Home() {
       <div className="eyebrow">Portfolio · 2026</div>
       <h1 className="page-title">
         Dina<span style={{ color: 'var(--neon)', textShadow: '0 0 20px var(--glow)' }}>.</span>
-        <br /> Digital Artisan
+        <br /> Computer Science Student
       </h1>
       <p className="page-sub">
-        Crafting elegant digital experiences with React, motion, and a splash of neon.
+        Building web applications with React, Node and MongoDB — third‑year student at
+        Suzhou Centennial College, class of 2027.
       </p>
 
       <div className="home__cta">
@@ -24,16 +25,16 @@ function Home() {
         <div className="section-num">01</div>
         <h2 className="mission__title">Mission Statement</h2>
         <p className="mission__text">
-          To build thoughtful, accessible, and beautifully animated interfaces that
-          tell a story — where every pixel is intentional, every interaction feels
-          alive, and every product leaves its audience smiling.
+          To build thoughtful, accessible interfaces that tell a story — where every
+          pixel is intentional, every interaction feels alive, and the code underneath
+          stays simple enough for the next person to read.
         </p>
       </div>
 
       <div className="stats">
-        <Stat label="Projects Delivered" value="12+" />
-        <Stat label="Years Studying" value="4" />
-        <Stat label="Coding Hours" value="∞" />
+        <Stat label="Course Projects" value="4" />
+        <Stat label="Public Repos" value="2" />
+        <Stat label="Core COMP Courses" value="4" />
       </div>
     </section>
   )
